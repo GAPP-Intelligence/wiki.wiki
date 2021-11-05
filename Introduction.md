@@ -1,7 +1,0 @@
-1.1.  Purpose 
-         The purpose of the Software Requirement Specification (SRS) is to present a detailed description of the GAPP admin panel. It explains the purpose and features of the system, the interfaces of the system, what the system does, the constraints under which it must operates and how the system will react to external stimuli. This document establishes best practices through application business requirements, business processes, functional and data requirements. The outcome is the creation of a useful and actionable dashboard, simplifying complex business requirements to provide users with a glance awareness of current performance. This document is intended for both the stakeholders and the developers of the system.
-1.2. Scope of Project
-This system is designed to maximize the businesses productivity by providing tools to assist in automating the business activities and process, which would otherwise have to be performed manually. By maximizing the system administrator’s work efficiency and production the system meets the user’s needs while remaining easy to understand and use.
-More specifically, this system is designed to allow a system administrator to manage the users of his website/app and assign them their roles according to queries received.  The software facilitates the administrator with orders and menu handling. The system also contains a relational database containing a list of users, drivers, riders, and menus.
-
-
