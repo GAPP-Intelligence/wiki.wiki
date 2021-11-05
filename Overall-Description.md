@@ -1,4 +1,4 @@
-2.1 GAPP Admin Panel Core Components
+## 2.1 GAPP Admin Panel Core Components
 
 
 
@@ -27,7 +27,7 @@
 
 
 
-2.2 Product functions:	
+## 2.2 Product functions:	
 
 2.2.1: The system provides the system administrator/user with the ability to manage users. This includes functionality to add, view, edit, and delete users from the system. In addition, the system provides the system administrator with the ability to manage users’ roles (add, view, edit, and delete). 
 2.2.2: Once the user roles have been defined, the system administrator becomes able to assign users to a selected role(s). 
@@ -43,7 +43,7 @@
 
 
 
-2.3	System Environment
+## 2.3	System Environment
          The GAPP admin panel System has two active actors and one cooperating system. The system administrator can access the system panel through the web. The administrator accesses the entire system directly. 
 2.4	Functional Requirements Specification
 	This section outlines the use cases for user. The system administrator is main actor in this system.
