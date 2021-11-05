@@ -39,9 +39,7 @@
 1.  system administrator can check the status of the orders.
 1.  The system is designed to be relevant for the audience to which it’s intended. Its content will be scalable for future expansion and growth.
 1.  The system is designed with the intention of remaining functional 100% of the time except for scheduled maintenance.
-***
 
-***
 
 
 
@@ -50,10 +48,14 @@
 
 ### 2.3	System Environment
          The GAPP admin panel System has two active actors and one cooperating system. The system administrator can access the system panel through the web. The administrator accesses the entire system directly. 
+
+
+
+
 ### 2.4	Functional Requirements Specification
 	This section outlines the use cases for user. The system administrator is main actor in this system.
 1. 	Administrator Use Case
-***
+
 
 
 Use case:  Handle users
@@ -82,7 +84,7 @@ Before this use case can be initiated, the GAPP admin panel administrator has al
 
 
 
-2.4.2 Use case:  Update slider
+### 2.4.2 Use case:  Update slider
 Diagram:
 
 Brief Description
@@ -100,7 +102,7 @@ Before this use case can be initiated, the Administrator has already accessed th
 
 
 
-2.4.3 Use case:  order
+### 2.4.3 Use case:  order
 Diagram:
 
 
@@ -114,13 +116,15 @@ The administrator manages orders.
 Initial Step-By-Step Description
 Before this use case can be initiated, the Editor has already accessed the article using the Update Article use case.
 
-1.	The administrator  selects to order. 
-2.	The system presents a list of order activities  with their status.
-3.	The order activities options are placed, delivered, ongoing and cancel .
-4.	The administrator can view the order number, shop number, order status, username, assigned to and date.
-5.	The administrator can add, delete, search, or reset action.
-6.	The system verifies that the order is still an active entity and will proceed to delivery.
-7.	If the order is cancelled, the system will remove it from the active order list. 
+1. The administrator  selects to order. 
+1. The system presents a list of order activities  with their status.
+1. The order activities options are placed, delivered, ongoing and cancel .
+1. The administrator can view the order number, shop number, order status, username, assigned to and date.
+1. The administrator can add, delete, search, or reset action.
+1. The system verifies that the order is still an active entity and will proceed to delivery.
+1. If the order is cancelled, the system will remove it from the active order list.
+
+ 
 
 
 
