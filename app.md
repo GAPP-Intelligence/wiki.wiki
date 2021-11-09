@@ -113,8 +113,8 @@ The system allow user to add/remove products in the shopping cart.
 
 
 ## 2.	Overall Description
-	
-2.1.	Product perspective
+### 	
+### 2.1.	Product perspective
 The product is a web-based system that allows the customer to shop virtually using the Internet and allow customers to buy the items of their desire from the store. It is aimed towards the vendors who want to reach out to the maximum cross-section of customer and common people who can be potential customer. It is user-friendly, ‘quick to learn’ and reliable application for the above purpose.
 ### 2.2.	Product functions
 It consists of two modules:
@@ -318,7 +318,7 @@ During Wellmart website development, we must design dynamic website interfaces, 
 
 
 
-**Description: **Remove product to the system. <br/> **Steps:**
+**Description:** Remove product to the system. <br/> **Steps:**
 1. Administrator clicks the button or link to initiate Remove Product process.
 1. System prompts the Administrator to select a product by searching or viewing a list of products.
 1. System validates the product information.
