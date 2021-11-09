@@ -24,11 +24,11 @@ The GAPP rider app has three basic modules, the riders, the communication link, 
 
 ### 2.1.	 Rider
 
-The rider shall be able to be in different states, these states are:
-   ** Offline** - the rider is logged out
-**Available **- the rider is logged in and available for new customers.
-**Waiting for customer** - the driver is logged in, has got an order, and is currently waiting for the customer’s response.
-**delivering an order**- the rider is logged in and is currently delivering an order to a destination.
+The rider shall be able to be in different states, these states are: <br/> 
+**Offline** - the rider is logged out <br/> 
+**Available**- the rider is logged in and available for new customers. <br/> 
+**Waiting for customer** - the driver is logged in, has got an order, and is currently waiting for the customer’s response. <br/> 
+**delivering an order**- the rider is logged in and is currently delivering an order to a destination. <br/> 
 **Soon available** - the driver is logged in and will be available in a certain amount of time.
 
 **Use case:**
