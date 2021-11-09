@@ -4,7 +4,7 @@
 This document is meant to delineate the features of GAPP Rider app, to serve as a guide to the developers on one hand and a software validation document for the prospective client on the other. It specializes in and provides delivery services across different cities in Pakistan with over * riders. Users can order from food app from any locations in the selected cities.
 With advancement of Technology, life of a person has becoming quite busy. Now he doesn’t have the time to wait at restaurant to buy food. GAPP Rider provides a quick delivery service to its users at nominal charges with various options like pick up locations etc. Who would like to go to the crowded restaurant? GAPP Rider app is the best options for today’s busy lifestyle.
 ### 1.2.	Scope
-scope contains to the GAPP rider application’s features for making it live.  It focuses on the company, the stakeholders, and applications, which allow for online orders and delivery.
+Scope contains to the GAPP rider application’s features for making it live.  It focuses on the company, the stakeholders, and applications, which allow for online orders and delivery.
 ### 1.3.	Functionality
 This section contains the requirements for the GAPP rider application. These requirements are organized by the features. Features are then refined into use case diagrams to capture the functional requirements of the system. All these functional requirements can be traced using tractability matrix. 
 
@@ -65,8 +65,8 @@ The most important feature of GAPP rider app is orders. User can pick order, del
 ### 2.3.	Positioning System
 The positioning system is a part of the GAPP Rider app’s components. 
 
-There are two modes for the positioning system:
-**Normal mode** - The rider has no order in the bucket. The positioning system sends information to the central about the positioning.
+There are two modes for the positioning system: <br/> 
+**Normal mode** - The rider has no order in the bucket. The positioning system sends information to the central about the positioning. <br/> 
 **Meter mode** - When the meter is running, i.e., there is an order, the positioning system sends exact coordinate to the app administrator and customer every 30 seconds. This to be able to record the path a ride takes. This information is used in case of complaints.
 
 The positioning information from a ride is stored in the central for all rides. The zone information that is sent in normal mode should not be stored.
@@ -84,7 +84,7 @@ To be able to fulfil the requirements in normal mode, a zone concept must be pre
 1. The central system should send updates on the traffic overview as soon there is a change in a zone, either on available riders or on available orders.
 
 ### 2.4.	Communication Link
-The requirements for the communication are made up by mostly non-functional requirements. The communication is primitive in the sense of context awareness but handles issues like guaranteed delivery and fault recovery. The communication has two main com ponents: The transmission and the communication server. The server is responsible for sending the information to the correct receiver. The media used depends on receiver and current conditions regarding the receiver. The basic function of the communication is to transmit digitally coded information.
+The requirements for the communication are made up by mostly non-functional requirements. The communication is primitive in the sense of context awareness but handles issues like guaranteed delivery and fault recovery. The communication has two main components: The transmission and the communication server. The server is responsible for sending the information to the correct receiver. The media used depends on receiver and current conditions regarding the receiver. The basic function of the communication is to transmit digitally coded information.
 
 **Requirements:**
 
@@ -106,8 +106,8 @@ For the former, feature style notation is used to define the requirements. The l
 
 ### 2.6.	Administrator
 
-The administrator shall be able to be in different states, these states are: 
-**Offline** - the administrator is logged out
+The administrator shall be able to be in different states, these states are: <br/> 
+**Offline** - the administrator is logged out <br/> 
 **Online** - the administrator is logged in
 
 1. If an administrator is not logged in to the system, the operations are limited to just login.
@@ -143,5 +143,4 @@ A central database is used for maintaining the database and the application serv
 The end- user part is fully portable, and any android system should be able to use the features of the system, including any hardware platform that is available or will be available in the future. 
 
 ### 3.2.	Technical requirements 
-
 This system will work on client-server architecture. It will require an internet server, and which will be able to run application. The system should support some commonly used browser such as Internet Explorer etc.
