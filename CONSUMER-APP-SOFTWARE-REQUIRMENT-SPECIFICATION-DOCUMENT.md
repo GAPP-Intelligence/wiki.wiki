@@ -1,17 +1,17 @@
 ## 1.	Introduction
 
-The introduction of the Software Requirements Specification (SRS) provides an overview of the entire WellMart SRS with purpose, scope, definitions, and overview of the SRS. The aim of this document is to gather and analyze and give an in-depth insight of the complete WellMart by defining the problem statement in detail. Nevertheless, it also concentrates on the capabilities required by stakeholders and their needs while defining high-level product features. The detailed requirements of the WellMart are provided in this document.
+The introduction of the Software Requirements Specification (SRS) provides an overview of the entire consumer website SRS with purpose, scope, definitions, and overview of the SRS. The aim of this document is to gather and analyze and give an in-depth insight of the complete consumer website by defining the problem statement in detail. Nevertheless, it also concentrates on the capabilities required by stakeholders and their needs while defining high-level product features. The detailed requirements of the consumer website are provided in this document.
 
 ### 1.1.	Purpose
 The purpose of the document is to collect and analyze all assorted ideas that have come up to define the system, its requirements with respect to consumers. Also, it predicts and sort out how we hope this product will be used to gain a better understanding of the project, outline concepts that may be developed later, and document ideas that are being considered, but may be discarded as the product develops.
 
-This document is meant to delineate the features of Wellmart, to serve as a guide to the developers on one hand and a software validation document for the prospective client on the other. The Online Shopping System (OSS)for grocery and pharmacy shop application is intended to provide complete solutions for administrator as well as customers through a single get way using the internet. It will enable administrator to setup online shop, customer to browse through the shop and purchase them online without having to visit the shop physically. The administration module will enable a system administrator to approve and reject requests for new products and items and maintain various lists of shop category.
+This document is meant to delineate the features of consumer website, to serve as a guide to the developers on one hand and a software validation document for the prospective client on the other. The Online Shopping System (OSS)for grocery and pharmacy shop application is intended to provide complete solutions for administrator as well as customers through a single get way using the internet. It will enable administrator to setup online shop, customer to browse through the shop and purchase them online without having to visit the shop physically. The administration module will enable a system administrator to approve and reject requests for new products and items and maintain various lists of shop category.
 In short, the purpose of this SRS document is to provide a detailed overview of our software product, its parameters, and goals. This document describes the project's target audience and its user interface, hardware, and software requirements. It defines how our client, team and audience see the product and its functionality.
 
 ### 1.2.	Scope
-Primarily, the scope pertains to the E-Store product features for making WellMart project live.  It focuses on the company, the stakeholders, and applications, which allow for online sales, distribution, and marketing of products.
+Primarily, the scope pertains to the E-Store product features for making consumer website project live.  It focuses on the company, the stakeholders, and applications, which allow for online sales, distribution, and marketing of products.
 ### 1.3.	Functionality
-This subsection contains the requirements for the WellMart. These requirements are organized by the features. Features are then refined into use case diagrams and to sequence diagram to best capture the functional requirements of the system. All these functional requirements can be traced using tractability matrix. 
+This subsection contains the requirements for the consumer website. These requirements are organized by the features. Features are then refined into use case diagrams and to sequence diagram to best capture the functional requirements of the system. All these functional requirements can be traced using tractability matrix. 
 
 ### 1.3.1.	Sell Configured to Ordered Products.
 
@@ -131,7 +131,7 @@ the web site. <br/> **Shopping Cart (SC):** SC is temporary storage for customer
 when purchasing items in the cart.
 
 ### 2.3.	Characteristics 
-There are following types of users in the NAB Computers Online Shopping System.
+There are following types of users in consumer website Online Shopping System.
 
 **Administrators:** The administrators have complete control over all the activities that can be performed. <br/>
 * They verify the user after he/she registers.
@@ -178,7 +178,7 @@ The user interface is web-based, allowing users to remotely access the system vi
 Since the application must run over the internet, all the hardware shall require connecting internet will be hardware interface for the system.
 
 ### 3.1.3.	Software interfaces
-During Wellmart website development, we must design dynamic website interfaces, create website functions and a database system, edit photos and pictures, so it has a set of software requirements.
+During consumer website development, we must design dynamic website interfaces, create website functions and a database system, edit photos and pictures, so it has a set of software requirements.
 
 ### 3.2.	Functional requirements
 
