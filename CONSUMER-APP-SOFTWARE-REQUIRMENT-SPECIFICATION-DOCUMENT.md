@@ -55,7 +55,6 @@ This subsection contains the requirements for the consumer website. These requir
 * The system allow user to update the profile information.
 
 ### 1.3.5.	Provide personalized profile
-.
 * The system displays both the active and completed order history in the customer profile.
 
 * The system allow user to select the order from the order history.
@@ -76,12 +75,9 @@ This subsection contains the requirements for the consumer website. These requir
 * The system displays detailed invoice for current order once it is confirmed.
 
 ### 1.3.8.	Provide shopping cart facility.
-
 * The system provides shopping cart during online purchase.
-
-The system allow user to add/remove products in the shopping cart.
+* The system allow user to add/remove products in the shopping cart.
 ### 1.3.9.	Allow multiple payment methods.
-.
 * The system displays available payment methods for payment.
 
 * The system allow user to select the payment method for order.
@@ -117,7 +113,7 @@ The system allow user to add/remove products in the shopping cart.
 ### 2.1.	Product perspective
 The product is a web-based system that allows the customer to shop virtually using the Internet and allow customers to buy the items of their desire from the store. It is aimed towards the vendors who want to reach out to the maximum cross-section of customer and common people who can be potential customer. It is user-friendly, ‘quick to learn’ and reliable application for the above purpose.
 ### 2.2.	Product functions
-It consists of two modules:
+It consists of two modules: </br>
 **Customer module Administrator module**
 * A customer should have a user account for carrying out transactions.
 * Administrator provides the customer with an account following proper registration procedures to prevent malpractices in the transactions.
