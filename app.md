@@ -1,19 +1,19 @@
-1.	Introduction
+## 1.	Introduction
 
 The introduction of the Software Requirements Specification (SRS) provides an overview of the entire WellMart SRS with purpose, scope, definitions, and overview of the SRS. The aim of this document is to gather and analyze and give an in-depth insight of the complete WellMart by defining the problem statement in detail. Nevertheless, it also concentrates on the capabilities required by stakeholders and their needs while defining high-level product features. The detailed requirements of the WellMart are provided in this document.
 
-1.1.	Purpose
+### 1.1.	Purpose
 The purpose of the document is to collect and analyze all assorted ideas that have come up to define the system, its requirements with respect to consumers. Also, it predicts and sort out how we hope this product will be used to gain a better understanding of the project, outline concepts that may be developed later, and document ideas that are being considered, but may be discarded as the product develops.
 
 This document is meant to delineate the features of Wellmart, to serve as a guide to the developers on one hand and a software validation document for the prospective client on the other. The Online Shopping System (OSS)for grocery and pharmacy shop application is intended to provide complete solutions for administrator as well as customers through a single get way using the internet. It will enable administrator to setup online shop, customer to browse through the shop and purchase them online without having to visit the shop physically. The administration module will enable a system administrator to approve and reject requests for new products and items and maintain various lists of shop category.
 In short, the purpose of this SRS document is to provide a detailed overview of our software product, its parameters, and goals. This document describes the project's target audience and its user interface, hardware, and software requirements. It defines how our client, team and audience see the product and its functionality.
 
-1.2.	Scope
+### 1.2.	Scope
 Primarily, the scope pertains to the E-Store product features for making WellMart project live.  It focuses on the company, the stakeholders, and applications, which allow for online sales, distribution, and marketing of products.
-1.3.	Functionality
+### 1.3.	Functionality
 This subsection contains the requirements for the WellMart. These requirements are organized by the features. Features are then refined into use case diagrams and to sequence diagram to best capture the functional requirements of the system. All these functional requirements can be traced using tractability matrix. 
 
-1.3.1.	Sell Configured to Ordered Products.
+### 1.3.1.	Sell Configured to Ordered Products.
 
 	The system displays all the products that can be purchase.
 	The system allows user to select the product.
@@ -23,7 +23,7 @@ This subsection contains the requirements for the WellMart. These requirements a
 	The system allows user to update the shopping to resolve conflict in the current scenario.
 	The system allows user to confirm the completion of shopping
 
-1.3.2.	Provide comprehensive product details.
+### 1.3.2.	Provide comprehensive product details.
 	3.1.2.1	The system displays detailed information of the selected products.
 	3.1.2.2	The system provides browsing options to see product details.
 
@@ -31,7 +31,7 @@ This subsection contains the requirements for the WellMart. These requirements a
 
 	The system displays detailed product categorization to the user.
 
-1.3.3.	Provide Search facility.
+### 1.3.3.	Provide Search facility.
 
 	The system enable user to enter the search text on the screen.
 
@@ -46,7 +46,7 @@ This subsection contains the requirements for the WellMart. These requirements a
 	The system notifies the user when no matching product is found on the search.
 
 
-1.3.4.	Maintain customer profile.
+### 1.3.4.	Maintain customer profile.
 
 	The system allow user to create profile and set his credential.
 
@@ -54,7 +54,7 @@ This subsection contains the requirements for the WellMart. These requirements a
 
 	The system allow user to update the profile information.
 
-1.3.5.	Provide personalized profile
+### 1.3.5.	Provide personalized profile
 .
 	The system displays both the active and completed order history in the customer profile.
 
@@ -65,29 +65,29 @@ This subsection contains the requirements for the WellMart. These requirements a
 	The system displays the most frequently searched items by the user in the profile.
 
 The system allow user to register for surveys in the profile
-1.3.6.	Contact confirmation.
+### 1.3.6.	Contact confirmation.
 
 	The system maintains customer contact information as a required part of customer profile.
 
 	The system sends an order confirmation to the user
 
-1.3.7.	Detailed invoice for customer.
+### 1.3.7.	Detailed invoice for customer.
 
 	The system displays detailed invoice for current order once it is confirmed.
 
-1.3.8.	Provide shopping cart facility.
+### 1.3.8.	Provide shopping cart facility.
 
 	The system provides shopping cart during online purchase.
 
 The system allow user to add/remove products in the shopping cart.
-1.3.9.	Allow multiple payment methods.
+### 1.3.9.	Allow multiple payment methods.
 .
 	The system displays available payment methods for payment.
 
 	The system allow user to select the payment method for order.
 
 
-1.3.10.	Allow online change or cancellation of order.
+### 1.3.10.	Allow online change or cancellation of order.
 
 	The system displays the orders that are eligible to change.
 
@@ -99,7 +99,7 @@ The system allow user to add/remove products in the shopping cart.
 
 	The system notifies the user about any changes made to the order.
 
-1.3.11.	Allow Online Product reviews and ratings
+### 1.3.11.	Allow Online Product reviews and ratings
 
 	The system displays the reviews and ratings of each product when it is selected.
 
@@ -112,7 +112,7 @@ The system allow user to add/remove products in the shopping cart.
 
 
 
-2.	Overall Description
+## 2.	Overall Description
 	
 2.1.	Product perspective
 The product is a web-based system that allows the customer to shop virtually using the Internet and allow customers to buy the items of their desire from the store. It is aimed towards the vendors who want to reach out to the maximum cross-section of customer and common people who can be potential customer. It is user-friendly, ‘quick to learn’ and reliable application for the above purpose.
