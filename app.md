@@ -15,95 +15,95 @@ This subsection contains the requirements for the WellMart. These requirements a
 
 ### 1.3.1.	Sell Configured to Ordered Products.
 
-	The system displays all the products that can be purchase.
-	The system allows user to select the product.
-	The system displays all the available components of the product to purchase.
-	The system enables user to add one or more component to the cart.
-	The system notifies the user about any conflict in the current configuration.
-	The system allows user to update the shopping to resolve conflict in the current scenario.
-	The system allows user to confirm the completion of shopping
+* The system displays all the products that can be purchase.
+* The system allows user to select the product.
+* The system displays all the available components of the product to purchase.
+* The system enables user to add one or more component to the cart.
+* The system notifies the user about any conflict in the current configuration.
+* The system allows user to update the shopping to resolve conflict in the current scenario.
+* The system allows user to confirm the completion of shopping
 
 ### 1.3.2.	Provide comprehensive product details.
-	3.1.2.1	The system displays detailed information of the selected products.
-	3.1.2.2	The system provides browsing options to see product details.
+* The system displays detailed information of the selected products.
+* The system provides browsing options to see product details.
 
-	3.1.3	Detailed product Categorizations
+### 3.1.3	Detailed product Categorizations
 
-	The system displays detailed product categorization to the user.
+* The system displays detailed product categorization to the user.
 
 ### 1.3.3.	Provide Search facility.
 
-	The system enable user to enter the search text on the screen.
+* The system enable user to enter the search text on the screen.
 
-	The system enable user to select multiple options on the screen to search.
+* The system enable user to select multiple options on the screen to search.
 
-	The system displays all the matching products based on the search
+* The system displays all the matching products based on the search
 
-	The system displays only * matching results on the current screen.
+* The system displays only * matching results on the current screen.
 
-	The system enable user to navigate between the search results.
+* The system enable user to navigate between the search results.
 
-	The system notifies the user when no matching product is found on the search.
+* The system notifies the user when no matching product is found on the search.
 
 
 ### 1.3.4.	Maintain customer profile.
 
-	The system allow user to create profile and set his credential.
+* The system allow user to create profile and set his credential.
 
-	The system authenticates user credentials to view the profile.
+* The system authenticates user credentials to view the profile.
 
-	The system allow user to update the profile information.
+* The system allow user to update the profile information.
 
 ### 1.3.5.	Provide personalized profile
 .
-	The system displays both the active and completed order history in the customer profile.
+* The system displays both the active and completed order history in the customer profile.
 
-	The system allow user to select the order from the order history.
+* The system allow user to select the order from the order history.
 
-	The system displays the detailed information about the selected order.
+* The system displays the detailed information about the selected order.
 
-	The system displays the most frequently searched items by the user in the profile.
+* The system displays the most frequently searched items by the user in the profile.
 
-The system allow user to register for surveys in the profile
+* The system allow user to register for surveys in the profile
 ### 1.3.6.	Contact confirmation.
 
-	The system maintains customer contact information as a required part of customer profile.
+* The system maintains customer contact information as a required part of customer profile.
 
-	The system sends an order confirmation to the user
+* The system sends an order confirmation to the user
 
 ### 1.3.7.	Detailed invoice for customer.
 
-	The system displays detailed invoice for current order once it is confirmed.
+* The system displays detailed invoice for current order once it is confirmed.
 
 ### 1.3.8.	Provide shopping cart facility.
 
-	The system provides shopping cart during online purchase.
+* The system provides shopping cart during online purchase.
 
 The system allow user to add/remove products in the shopping cart.
 ### 1.3.9.	Allow multiple payment methods.
 .
-	The system displays available payment methods for payment.
+* The system displays available payment methods for payment.
 
-	The system allow user to select the payment method for order.
+* The system allow user to select the payment method for order.
 
 
 ### 1.3.10.	Allow online change or cancellation of order.
 
-	The system displays the orders that are eligible to change.
+* The system displays the orders that are eligible to change.
 
-	The system allow user to select the order to be changed.
+* The system allow user to select the order to be changed.
 
-	The system allow user to cancel the order
+* The system allow user to cancel the order
 
-	The system allow user to change shipping, payment method.
+* The system allow user to change shipping, payment method.
 
-	The system notifies the user about any changes made to the order.
+* The system notifies the user about any changes made to the order.
 
 ### 1.3.11.	Allow Online Product reviews and ratings
 
-	The system displays the reviews and ratings of each product when it is selected.
+* The system displays the reviews and ratings of each product when it is selected.
 
-	The system enables the user to enter their reviews and ratings.
+* The system enables the user to enter their reviews and ratings.
 
 
 
@@ -119,38 +119,38 @@ The product is a web-based system that allows the customer to shop virtually usi
 ### 2.2.	Product functions
 It consists of two modules:
 **Customer module Administrator module**
-* -	A customer should have a user account for carrying out transactions.
-* -	Administrator provides the customer with an account following proper registration procedures to prevent malpractices in the transactions.
-* -	Any visitor is allowed to browse through the product list, their prices.
+* A customer should have a user account for carrying out transactions.
+* Administrator provides the customer with an account following proper registration procedures to prevent malpractices in the transactions.
+* Any visitor is allowed to browse through the product list, their prices.
 
-**Account Management (AM):** AM allows users to create, edit, and view accounts information. It also allows the user to log-in/out of the system.
-**Search Engine (SE):** SE is the tool that assists the user in finding a specific item in the database. It can receive search criteria, find search criteria, and return the results of the search.
+**Account Management (AM):** AM allows users to create, edit, and view accounts information. It also allows the user to log-in/out of the system. <br/>
+**Search Engine (SE):** SE is the tool that assists the user in finding a specific item in the database. It can receive search criteria, find search criteria, and return the results of the search. <br/>
 **Product Management (PM)**: PM allows administrator to manage the product line shown on
-the web site. Shopping Cart (SC): SC is temporary storage for customers shopping on the web. Items from the inventory can be reserved in a virtual cart until the customer decides to purchase.
+the web site. <br/> **Shopping Cart (SC):** SC is temporary storage for customers shopping on the web. Items from the inventory can be reserved in a virtual cart until the customer decides to purchase. <br/>
 **Purchasing and Payment (PP)**: PP is used to approve and transfer payment from buyers
 when purchasing items in the cart.
 
 ### 2.3.	Characteristics 
 There are following types of users in the NAB Computers Online Shopping System.
 
-**Administrators:** The administrators have complete control over all the activities that can be performed.
-* -	They verify the user after he/she registers.
-* -	They must provide rules for the transactions.
-* -	They must maintain the website and update the same making necessary changes at times.
-* -	They must take care of the security issues involved in the transactions.
-* -	They must inform the users about their transaction status and keep them updated about the progress through emails.
-* -	Any failures in the system must be detected and repaired.
+**Administrators:** The administrators have complete control over all the activities that can be performed. <br/>
+* They verify the user after he/she registers.
+* They must provide rules for the transactions.
+* They must maintain the website and update the same making necessary changes at times.
+* They must take care of the security issues involved in the transactions.
+* They must inform the users about their transaction status and keep them updated about the progress through emails.
+* Any failures in the system must be detected and repaired.
 
 **Customers:** They are the registered members of the online store website. They can view the list of products and purchase items.
 
 
 ### 2.4.	Constraints 
-* -	The main constraint here would be the checking the genuineness of the buyer, which is not always possible. There can be security risks involved.
-* -	Real-life credit card validation and Banking system is not implemented.
--	
+* The main constraint here would be the checking the genuineness of the buyer, which is not always possible. There can be security risks involved.
+* Real-life credit card validation and Banking system is not implemented.
+	
 ### 2.5.	Assumptions and dependencies
 
-* -	Administrator is created in the system already.
+* Administrator is created in the system already.
 
 
 
@@ -185,13 +185,13 @@ During Wellmart website development, we must design dynamic website interfaces, 
 ### 3.2.1.	Use case 1	
 **Customer**
 
-**Use Case:** Register account
+**Use Case:** Register account <br/>
 **Diagram:**
 
 
 
 
-**Description:** Register a new customer account with the system. **Steps:**
+**Description:** Register a new customer account with the system. <br/> **Steps:**
 1.Customer first clicks on the button or link to initiate registration process.
 1.System prompts the customer to fill out his/her first name, last name, shipping address, contact number and their password.
 1.Customer enters fields.
@@ -199,51 +199,51 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1.System creates a new account for the Customer.
 1.System displays an account home page to Customer.
 
-**Use Case:** Log-in account
+**Use Case:** Log-in account <br/>
 **Diagram:** 
 
-**Description:** Login to a customer account with the system. **Steps:**
-1.	Customer clicks on the button or link to initiate the login process.
-2.	System prompts the customer for his/her contact number and password.
-3.	System verifies the information.
-4.	System displays account home page to the Customer.
+**Description:** Login to a customer account with the system. <br/> **Steps:**
+1. Customer clicks on the button or link to initiate the login process.
+1. System prompts the customer for his/her contact number and password.
+1. System verifies the information.
+1. System displays account home page to the Customer.
 
-**Use Case:** Log-out account
+**Use Case:** Log-out account <br/>
 **Diagram:**
 
 
 
-**Description:** Logout the customer account on the system. **Steps:**
+**Description:** Logout the customer account on the system. <br/> **Steps:**
 1. Customer clicks the button or link to initiate logout process.
 1. System displays the home page.
 
-**Use Case:** Manage account
+**Use Case:** Manage account <br/>
 **Diagram:**
 
 
 
-**Description:** Edit the customer account details. **Steps:**
+**Description:** Edit the customer account details. <br/> **Steps:**
 1. Customer clicks the button or link to initiate the process to edit the account.
 1. System displays the account home page to the Customer.
 1. Customer clicks the button or link to edit the account details.
 1. System verifies the changes.
 1. System stores new account information
 
-**Use Case:** Search Product
+**Use Case:** Search Product <br/>
 **Diagram:**
 
 
-**Description: **Customer searches the desired product. **Steps:**
-1.	Customer enters a category or name of the product in the search engine.
-2.	System searches the matching product.
-3.	System displays the results.
+**Description: **Customer searches the desired product. <br/> **Steps:**
+1. Customer enters a category or name of the product in the search engine.
+1. System searches the matching product.
+1. System displays the results.
 
-**Use Case:** Add item to cart
+**Use Case:** Add item to cart <br/>
 **Diagram:**
 
 
 
-**Description:** Customer adds item(s) in the cart. **Steps:**
+**Description:** Customer adds item(s) in the cart. <br/> **Steps:**
 
 1. Customer specifies the quantity of item(s) to be ordered.
 1. System checks the availability of the product.
@@ -253,24 +253,24 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1. Customer returns to product listings.
 
 
-**Use Case:** Remove item from cart
+**Use Case:** Remove item from cart <br/>
 **Diagram:**
 
 
-**Description:** Customer removes item(s) in the cart **Steps:**
+**Description:** Customer removes item(s) in the cart <br/> **Steps:**
 1. Customer selects the item in the cart and clicks the button to initiate the deletion of item(s).
 1. System prompts the customer to specify quantity of items to remove from cart.
 1. Customer confirms the number of items to remove.
 1. System removes the item(s) from the cart.
 
-**Use Case:** Confirm order
+**Use Case:** Confirm order <br/>
 **Diagram:**
 
 
 
 
 
-**Description:** Customer places and confirms an order. **Steps:**
+**Description:** Customer places and confirms an order. <br/> **Steps:**
 
 1. Customer clicks the button or link to initiate the confirmation process.
 1. System calculates order of items in the shopping cart.
@@ -282,54 +282,54 @@ During Wellmart website development, we must design dynamic website interfaces, 
 
 **Administrator**
 
-**Use Case:** Log-in account
+**Use Case:** Log-in account <br/>
 **Diagram:**
 
 
-**Description:** Login to an Administrator account with the system. **Steps:**
+**Description:** Login to an Administrator account with the system. <br/> **Steps:**
 
 1. Administrator clicks button or link to initiate login process.
 1. System prompts the Administrator for contact number and password.
 1. System verifies information.
 1. System displays account home page to Administrator.
 
-**Use Case:** Logout account
+**Use Case:** Logout account <br/>
 **Diagram:**
 
 
 
-**Description**: Logout the Administrator account on the system. **Steps:**
+**Description**: Logout the Administrator account on the system. <br/> **Steps:**
 1. Administrator clicks button or link to initiate logout process.
 1. System displays home page
 
-**Use Case:** Add product
+**Use Case:** Add product <br/>
 **Diagram:**
 
 
-**Description:** Add product to the system.
+**Description:** Add product to the system. <br/>
 1. Administrator clicks the button or link to initiate Add Product process.
 1. System prompts the Administrator to fill out product name, product id, product description, product price, upload a product image, number of items in inventory, and availability of product.
 1. System validates the new product information.
 1. System creates a new product page for the new product.
 1. System displays the newly created product page.
 
-**Use Case:** Delete product
+**Use Case:** Delete product <br/>
 **Diagram:**
 
 
 
-**Description: **Remove product to the system. **Steps:**
+**Description: **Remove product to the system. <br/> **Steps:**
 1. Administrator clicks the button or link to initiate Remove Product process.
 1. System prompts the Administrator to select a product by searching or viewing a list of products.
 1. System validates the product information.
 1. System removes the product page and product information from the system.
 1. System displays the newly created product page.
 
-**Use Case:** Update product
+**Use Case:** Update product <br/>
 **Diagram:**
 
 
-**Description:** Update Product attributes within the system. **Steps:**
+**Description:** Update Product attributes within the system. <br/> **Steps:**
 1. Administrator clicks the button or link to initiate Update Product Attributes process.
 1. System prompts the Administrator to select a product by searching or viewing a list of products.
 1. System displays all the product attributes and allows Administrator to update the product name, product id, product description, product price, update the product image, product availability, and/or the number of items in the inventory.
