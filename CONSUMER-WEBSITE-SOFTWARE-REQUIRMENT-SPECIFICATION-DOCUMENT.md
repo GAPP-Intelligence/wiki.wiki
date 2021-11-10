@@ -106,9 +106,9 @@ During Wellmart website development, we must design dynamic website interfaces, 
 **Customer** 
 
 **Use Case:** Register account <br/>
-**Diagram:**
+**Diagram:** <br/>
 
-
+![Register Account](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=4%3A2)
 
 
 **Description:** Register a new customer account with the system. <br/>
@@ -121,8 +121,8 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1. System displays an account home page to Customer.
 
 **Use Case:** Log-in account <br/>
-**Diagram:** 
-
+**Diagram:**  <br/>
+![Login](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=4%3A3)
 **Description:** Login to a customer account with the system. <br/>
 **Steps:**
 1. Customer clicks on the button or link to initiate the login process.
@@ -131,8 +131,8 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1. System displays account home page to the Customer.
 
 **Use Case:** Log-out account <br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Logout](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=4%3A4)
 
 
 **Description:** Logout the customer account on the system. <br/> **Steps:** <br/>
@@ -140,7 +140,8 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1. System displays the home page.
 
 **Use Case:** Manage account <br/>
-**Diagram:**
+**Diagram:** <br/>
+![Manage Account](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=4%3A5)
 
 
 
@@ -153,8 +154,8 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1. System stores new account information
 
 **Use Case:** Search Product <br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Search Product](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A60)
 
 **Description:** Customer searches the desired product. <br/>
 **Steps:**
@@ -163,8 +164,8 @@ During Wellmart website development, we must design dynamic website interfaces, 
 1. System displays the results.
 
 **Use Case:** Add item to cart <br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Add item to cart](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A61)
 
 
 Description: Customer adds item(s) in the cart. <br/> **Steps:**
@@ -178,8 +179,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 
 
 **Use Case:** Remove item from cart <br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Remove item from cart](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A62)
 
 **Description**: Customer removes item(s) in the cart <br/> **Steps:**
 1. Customer selects the item in the cart and clicks the button to initiate the deletion of item(s).
@@ -188,8 +189,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 1. System removes the item(s) from the cart.
 
 **Use Case:** Confirm order <br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Confirm Order](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A63)
 
 
 
@@ -208,7 +209,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 **Administrator** <br/>
 
 **Use Case:** Log-in account <br/>
-**Diagram:**
+**Diagram:** <br/>
+![Login ](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=4%3A3)
 
 
 **Description:** Login to an Administrator account with the system. <br/>
@@ -220,8 +222,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 1. System displays account home page to Administrator.
 
 **Use Case:** Logout account <br/>
-**Diagram:** 
-
+**Diagram:** <br/>
+![Logout](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=4%3A4)
 
 
 **Description** Logout the Administrator account on the system. <br/>
@@ -230,8 +232,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 1. System displays home page
 
 **Use Case:** Add product <br/> 
-**Diagram:**
-
+**Diagram:** <br/>
+![Add item](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A61)
 
 **Description:** Add product to the system. <br/>
 1. Administrator clicks the button or link to initiate Add Product process.
@@ -241,8 +243,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 1. System displays the newly created product page.
 
 **Use Case:** Delete product <br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Delete Product](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A64)
 
 
 **Description:** Remove product to the system.<br/> 
@@ -254,8 +256,8 @@ Description: Customer adds item(s) in the cart. <br/> **Steps:**
 1. System displays the newly created product page.
 
 **Use Case:** Update product<br/>
-**Diagram:**
-
+**Diagram:** <br/>
+![Update Product](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=6%3A65)
 
 **Description:** Update Product attributes within the system. <br/>
 **Steps:**
