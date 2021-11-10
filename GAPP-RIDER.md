@@ -32,7 +32,8 @@ The rider shall be able to be in different states, these states are: <br/>
 **delivering an order**- the rider is logged in and is currently delivering an order to a destination. <br/> 
 **Soon available** - the driver is logged in and will be available in a certain amount of time.
 
-**Use case:**
+**Use case:** <br/>
+![Rider Use Case](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=0%3A1)
 
 1. If a rider is not logged in to the system, the operations are limited to login.
 1. The log in shall be confirmed by contact number and password.
