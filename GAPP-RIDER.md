@@ -14,7 +14,7 @@ This section contains the requirements for the GAPP rider application. These req
 
 ## 2.	Overall description 
 The graphical user interface designed for GAPP Rider application consists of following pages: <br/>
-                **User Interface Description** </br>
+                **User Interface Description** <br/>
 ![GAPP Rider Components](https://www.figma.com/file/a0tfjEmxbXAV4f3zojI2An/Documentation?node-id=26%3A2)
 * Login Page
 * Home 
