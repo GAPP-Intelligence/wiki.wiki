@@ -9,6 +9,7 @@ More specifically, this system is designed to allow a system administrator to ma
 ## 2. overall Description
 
 ### 2.1 GAPP Admin Panel Core Components
+![Admin Panel components](https://www.figma.com/file/a0tfjEmxbXAV4f3zojI2An/Untitled?node-id=22%3A2)
 ### 2.2 Product functions:
 1. The system provides the system administrator/user with the ability to manage users. This includes functionality to add, view, edit, and delete users from the system. In addition, the system provides the system administrator with the ability to manage users’ roles (add, view, edit, and delete).
 1. Once the user roles have been defined, the system administrator becomes able to assign users to a selected role(s).
