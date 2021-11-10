@@ -66,8 +66,7 @@ There are following types of users in the NAB Computers Online Shopping System.
 
 ### 2.4.	Constraints 
 The main constraint here would be the checking the genuineness of the buyer, which is not always possible. There can be security risks involved.
-Real-life credit card validation and Banking system is not implemented.
--	
+Real-life credit card validation and Banking system is not implemented.	
 ### 2.5.	Assumptions and dependencies
 
 -	Administrator is created in the system already.
