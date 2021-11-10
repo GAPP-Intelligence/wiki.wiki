@@ -28,10 +28,11 @@ The GAPP admin panel System has two active actors and one cooperating system. Th
 ### 2.4 Functional Requirements Specification
 This section outlines the use cases for user. The system administrator is main actor in this system.
 
-### 2.4.1 Administrator Use Case
-Use case: Handle users Diagram:
+**2.4.1 Administrator Use Case**
 
-Brief Description The Reader accesses the GAPP admin panel, select manage users or manage drivers. Initial Step-By-Step Description Before this use case can be initiated, the GAPP admin panel administrator has already accessed the panel.
+**Use case:** **Handle users** <br/>  **Diagram**: <br/> 
+
+**Brief Description** <br/> The Reader accesses the GAPP admin panel, select manage users or manage drivers. <br/>  **Initial Step-By-Step Description** <br/>  Before this use case can be initiated, the GAPP admin panel administrator has already accessed the panel.
 
 1. The administrator chooses users.
 1. The system displays the choices to the administrator .
@@ -41,27 +42,30 @@ Brief Description The Reader accesses the GAPP admin panel, select manage users 
 1. The system provides the requested results.
 1. The Reader can also selects the “manage driver”.
 1. The system presents the users panel to the administrator .
-1. The Reader chooses to add, search, edit, deactivate, or reset the drivers.
-1. The system provides the requested results.
-2.4.2 Use case: Update slider
-Diagram:
+1. The Reader chooses to add, search, edit, deactivate, or reset the drivers. <br/> 
+1. The system provides the requested results. <br/> 
 
-Brief Description The administrator adds/updates a new slider image.
+**2.4.2 Use case: Update slider** <br/> 
+**Diagram:** <br/> 
 
-Initial Step-By-Step Description Before this use case can be initiated, the Administrator has already accessed the admin panel of the GAPP.
+**Brief Description** <br/>  The administrator adds/updates a new slider image.
+
+**Initial Step-By-Step Description** <br/>  Before this use case can be initiated, the Administrator has already accessed the admin panel of the GAPP.
 
 1. The Editor selects slider.
 1. The system presents a choice of adding or updating.
 1. The Editor chooses to add, search or to update.
 1. The system links to the App or website .
 1. If the administrator is adding an image, the system asks to upload files in image format.
-1. The administrator can edit or delete slider image.
-2.4.3 Use case: order
-Diagram:
+1. The administrator can edit or delete slider image. <br/> 
 
-Brief Description The administrator manages orders.
+**2.4.3 Use case: order** <br/> 
 
-Initial Step-By-Step Description Before this use case can be initiated, the Editor has already accessed the article using the Update Article use case.
+**Diagram:** <br/> 
+
+**Brief Description** <br/>  The administrator manages orders.
+
+**Initial Step-By-Step Description** <br/> Before this use case can be initiated, the Editor has already accessed the article using the Update use case.
 
 1. The administrator selects to order.
 1. The system presents a list of order activities with their status.
@@ -70,6 +74,58 @@ Initial Step-By-Step Description Before this use case can be initiated, the Edit
 1. The administrator can add, delete, search, or reset action.
 1. The system verifies that the order is still an active entity and will proceed to delivery.
 1. If the order is cancelled, the system will remove it from the active order list.
+
+### 2.5 Non-Functional Requirements 
+
+The non-functional requirements are going to include a couple categories that we use to benchmark the project. There is the measurement of time taken to process the pages, reliability of our application to store data and retrieve data, recoverability of the applications state in case of failure, and integrity of information provided by the GAPP admin panel. 
+
+**Time taken**
+
+The time taken to serve pages is how the software will deliver results to users. This includes having low delays during heavy traffic on the GAPP panel, as well as retrieving data efficiently during high demand. 
+
+**Reliability**
+
+Reliability is measured by whether the web application can be accessed to write or read. Reliability will make sure the data that is saved is valid, and test cases can be made to check data validity. 
+
+**Recoverability** 
+
+Recoverability is the ability to return to a functioning state if something were to go wrong. This is achieved by creating backups regularly. 
+
+**Integrity**  
+
+The integrity of the information provided by GAPP application should be enforced by following strict guidelines. Any information that doesn’t follow the guidelines will be rejected by the web application. 
+
+ 
+
+**Security** 
+
+*  GAPP admin panel uses Active Directory for member/ administrator authentication to Intranet 
+
+*  GAPP admin panel uses system-based security roles for authorization to system modules and core components 
+
+*  Application shall be configured with a Secure protocol  
+
+* Modules published to external users are integrated and made available through public-facing App or website Internet website without password requirements. 
+
+The server on which the GAPP admin panel resides have its own security to prevent unauthorized write/delete access. There is no restriction on read access. The use of email by a system administrator or user is on the client systems and thus is external to the system. The PC on which the GAPP admin panel resides have its own security. Only the administrator has physical access to the system and the program on it. There is no special protection built into this system other than to provide the administrator with manage access to the GAPP Admin panel to manage his business.  
+
+· The specific hardware configurations for webserver, database server and GAPP operator desktops is determined in collaboration with IT Staff to follow applicable GAPP admin panel Standards. 
+
+**System Specifications:** <br/>
+
+**Production environment**
+  *Application** - Server – Windows 10  
+*Database**** - Server – SQL Server  
+
+**Testing environment**
+
+**Application** - Server - Windows 10  
+
+**Database** - Server – SQL Server  
+
+**Security Model Windows web security model** 
+
+The specific hardware configurations for webserver, database server and GAPP operator desktops is determined in collaboration with IT Staff to follow applicable GAPP admin panel Standards. 
 
 ## 3. Specific Requirements
 
