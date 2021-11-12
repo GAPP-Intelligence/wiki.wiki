@@ -244,13 +244,13 @@ Test environment:
 Development environment:
 The specific hardware configurations for webserver, database server and GAPP operator desktops is determined in collaboration with IT Staff to follow applicable GAPP admin panel Standards.
 ### 3.4 Software Planned System Specifications:
-Production environment
-Application - Server – Windows 10
+**Production environment** <br/>
+**Application** - Server – Windows 10 <br/>
+**Database** - Server – SQL Server <br/>
+**Testing environment** <br/>
+Application - Server - Windows 10 <br/>
 Database - Server – SQL Server
-Testing environment
-Application - Server - Windows 10
-Database - Server – SQL Server
-System development platform:
+**System development platform:**
 Security Model Windows web security model
 ### 3.5 Policy and Regulation Requirements
 Specify relevant applicable laws, regulations, policies, and standards that affect the operation and performance of the system, as well as any relevant external regulatory requirements, or constraints imposed by normal business practices. 3.5.1 Policy Requirements
