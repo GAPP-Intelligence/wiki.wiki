@@ -75,6 +75,109 @@ This section outlines the use cases for user. The system administrator is main a
 1. The system verifies that the order is still an active entity and will proceed to delivery.
 1. If the order is cancelled, the system will remove it from the active order list.
 
+**2.4.4 Use case:  Menu category** <br/>
+![Menu Catagory](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=11%3A67)
+ 
+
+ 
+
+**Brief Description** 
+
+The administrator manages menu category. 
+
+ 
+
+**Initial Step-By-Step Description** 
+
+ 
+
+1. The administrator selects “menu category”.  
+
+1. The system presents a list of menu category with their status. 
+
+1. The order status options are active and deactivate. 
+
+1. The administrator can view the order number, shop number, order status, username, assigned to and date. 
+
+1. The administrator can add, delete, search, or reset action. 
+
+1. If the category is deleted, the system will remove it from the menu order list.  
+
+**2.4.5 Use case:  manage listing** <br/>
+![Manage Listing](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=11%3A86)
+
+ 
+
+ 
+
+**Brief Description** 
+
+The administrator manages listing. 
+
+ 
+
+**Initial Step-By-Step Description** 
+
+ 
+
+1. The administrator selects “manage listing”.  
+
+1. The system presents a list of menu category with their status. 
+
+1. The order status options are active and deactivate. 
+
+1. The administrator can add, edit, deactivate, delete, search, or reset action. 
+
+1. If the menu item is deleted, the system will remove it from the menu order list.  
+
+ 
+
+**2.4.6 Use case:  Android setting** <br/>
+![Android Setting](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=11%3A105)
+
+ 
+
+ 
+
+**Brief Description** 
+
+The administrator manages android setting.. 
+
+ 
+
+**Initial Step-By-Step Description** 
+
+1. The administrator selects “android”.  
+
+1. The administrator can select the image for the application icon. 
+
+1. The administrator can select the image for the splash screen. 
+
+**2.4.7 Use case:  Website** <br/>
+![Website Setting](https://www.figma.com/file/V90yuumter8AMWkugEXyjj/welcome?node-id=11%3A124)
+
+ 
+
+ 
+
+**Brief Description** 
+
+The administrator manages website setting.. 
+
+ 
+
+**Initial Step-By-Step Description** 
+
+ 
+
+1. The administrator selects “website”.  
+
+1. The administrator can select the action for website title. 
+
+1. The administrator can select the action for website description. 
+
+1. The administrator can select the action for website URL. 
+
 ### 2.5 Non-Functional Requirements 
 
 The non-functional requirements are going to include a couple categories that we use to benchmark the project. There is the measurement of time taken to process the pages, reliability of our application to store data and retrieve data, recoverability of the applications state in case of failure, and integrity of information provided by the GAPP admin panel. 
