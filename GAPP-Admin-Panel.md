@@ -218,13 +218,13 @@ The server on which the GAPP admin panel resides have its own security to preven
 
 **Production environment**
   *Application** - Server – Windows 10  
-*Database**** - Server – SQL Server  
+*Database**** - Server – MySQL
 
 **Testing environment**
 
 **Application** - Server - Windows 10  
 
-**Database** - Server – SQL Server  
+**Database** - Server – MySQL 
 
 **Security Model Windows web security model** 
 
@@ -246,10 +246,10 @@ The specific hardware configurations for webserver, database server and GAPP ope
 ### 3.4 Software Planned System Specifications:
 **Production environment** <br/>
 **Application** - Server – Windows 10 <br/>
-**Database** - Server – SQL Server <br/>
+**Database** - Server – MySQL <br/>
 **Testing environment** <br/>
 Application - Server - Windows 10 <br/>
-Database - Server – SQL Server
+Database - Server – MySQL
 **System development platform:**
 Security Model Windows web security model
 ### 3.5 Policy and Regulation Requirements
